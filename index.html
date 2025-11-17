@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="./style.css">
+
+  <title>Traveler</title>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-sm navbar-light bg-secondary fixed-top">
+        <div class="container-fluid">
+              <a class="navbar-brand" href="#">
+                  <span class="logoname">Traveler</span>
+                  <img src="./images/img1.jpg" alt="Logo" style="width:60px;" class="rounded-pill"> 
+                </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse nav_menu" id="mynavbar">
+            <ul class="navbar-nav  ms-auto" role="tablist">
+              <li class="nav-item">
+                <a class="nav-link active" data-bs-toggle="pill" href="#home">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" >Destination</a>
+                  <ul class="dropdown-menu bg-secondary">
+                    <li><a href="#asia" class="dropdown-item" data-bs-toggle="pill">Asia</a></li>
+                    <li><a href="#europe" class="dropdown-item" data-bs-toggle="pill">Europe</a></li>
+                    <li><a href="#america" class="dropdown-item" data-bs-toggle="pill">America</a></li>
+                    <li><a href="#africa" class="dropdown-item" data-bs-toggle="pill">Africa</a></li>
+                  </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link"  data-bs-toggle="pill"  href="#aboutus">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="pill" href="#contactus">Contact Us</a>
+              </li>
+            </ul>
+            </div>
+            </div>
+            </nav>
+
+
+            <div class="tab-content" style="margin-top:80px; margin-bottom: 10vh;">
+            <div id="home" class="container tab-pane active">
+              <div id="demo" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                  <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                  <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="./images/t1.jpg" alt="home" class=" img-fluid d-flex">
+                    <div class="carousel-caption text-dark">
+                      <h1 class="homebox"><b>Best places <br> to visit</b> <br><span class="para">...Travel makes one modest , you see what a tiny place you occupy in the world...</span></h1>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="./images/t2.webp" alt="Asia" class=" img-fluid d-flex" >
+                    <div class="carousel-caption text-dark">
+                      <h1 class="homebox"><b>Best places <br> to visit</b> <br> <span class="para">...Wherever you go with all your heart...</span></h1>                   
+                    </div> 
+                  </div>
+                  <div class="carousel-item">
+                    <img src="./images/t3.jpg" alt="Europe" class=" img-fluid d-flex" style="height: 80vh; width: 100%;" >
+                    <div class="carousel-caption text-dark">
+                      <h1 class="homebox"><b>Best places <br> to visit</b><br><span class="para">...Still round the corner, there may wait, a new road or a secret gate...</span></h1>
+                    </div>  
+                  </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                  <span class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+              <p>Travelers are always looking for inspiration to guide their adventures. Coming up with a list of places to visit can be challenging when you're staring at a globe. What are the top tourist attractions in the world? The most iconic sites that all travelers have on their bucket-list of things to see around the globe?</p>
+              <p>
+                If you're looking to start your own checklist of places to visit during your life, begin with our list of the top tourist attractions in the world.
+              </p>
+              </div>
+
+
+            <div id="asia" class="container-fluid tab-pane fade desti">
+              <img src="./images/theme.webp" alt="Asia" class="img-fluid theme_img">
+              <h1 class=" title">Asia</h1>
+              <p class="theme_para">...Asia is the largest continent by both size and population—a diverse, multi-cultural melting pot of some of the oldest civilizations on Earth...</p>
+              <p><hr></p>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/mountfuji.jpg" alt="mountfuji" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">1. Mount Fuji, Japan</h6>
+                </div>
+                <div class="col">
+                  <p>•  Mount Fuji is the tallest mountain in Japan and is known for its graceful conical form.
+                      It is the country's sacred symbol, and temples and shrines are located around and on the volcano.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/fXJ8EB1WoF4" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13015.194744492559!2d138.71706364771148!3d35.3606420624719!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6019629a42fdc899%3A0xa6a1fcc916f3a4df!2sMount%20Fuji!5e0!3m2!1sen!2slk!4v1688114801856!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/deadsea.jpg" alt="deadsea" class="mx-auto d-block desti_img" >
+                  <h6 class="text-center">2. Dead Sea, Israel</h6>
+                </div>
+                <div class="col">
+                  <p>•  The dark blue waters of the Dead Sea touch the borders of both Jordan and Israel. 
+                      Actually a lake despite its name, the Dead Sea sits at the lowest land elevation on Earth—over 430 meters below 
+                      sea level. With a salt concentration of around 31 percent—almost 10 times saltier than the ocean —the Dead Sea is so thick, nothing can sink into it,
+                      and everyone who walks into it will naturally float.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/RzmZcuWIggg" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d435266.5532309596!2d35.16062391029909!3d31.537342314346485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15033c2eaf9fbba1%3A0xf38cff48a0c15882!2sDead%20Sea!5e0!3m2!1sen!2slk!4v1688115899574!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/phuket.jpg" alt="phuket" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">3. Phuket, Thailand</h6>
+                </div>
+                <div class="col">
+                  <p>•	Thailand's biggest island is also a magnet for visitors—and for good reason. 
+                      Phuket boasts some of the best beaches in the country, with clean, 
+                      soft, rolling sands and turquoise waters as far as the eye can see.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/KrV-EOBbTn8" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d505923.5681127637!2d97.77960838766799!3d7.839686365894898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x305031e2c462524f%3A0xe9ca9a85063dba21!2sPhuket%2C%20Thailand!5e0!3m2!1sen!2slk!4v1688115347529!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/beijing.jpg" alt="beijing" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">4. Beijing, China</h6>
+                </div>
+                <div class="col">
+                  <p>•	One of the most populous cities in the world, Beijing is also one of the oldest. You can get a peek into 
+                      that history by walking the hutongs of Beijing, the narrow alleyways lined up with traditional homes and courtyards.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/xWAJsxjbCl4" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d783132.6783924532!2d116.39745889999999!3d39.9388838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35f05296e7142cb9%3A0xb9625620af0fa98a!2sBeijing%2C%20China!5e0!3m2!1sen!2slk!4v1688115547745!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/jaipur.jpg" alt="jaipur" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">5. Jaipur, India</h6>
+                </div>
+                <div class="col">
+                  <p>•	Jaipur is famous as Pink City of India and it is also the Capital City of Rajasthan. Jaipur is famous 
+                    for Rajasthani traditional Jewelry, traditional fabrics and handicrafts, 
+                    and also for traditional Rajasthani cuisine.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/IKGZEUAZ7pk" title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d227748.86053520977!2d75.79055784999998!3d26.885210750000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396c4adf4c57e281%3A0xce1c63a0cf22e09!2sJaipur%2C%20Rajasthan%2C%20India!5e0!3m2!1sen!2slk!4v1688115618768!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+
+
+            <div id="europe" class="container-fluid tab-pane fade desti">
+              <img src="./images/theme.webp" alt="Europe" class="img-fluid theme_img">
+              <h1 class="title">Europe</h1>
+              <p class="theme_para">...European countries have lots to offer visitors...</p>
+              <p><hr></p>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/eiffeltower.jpg" alt="effiletower" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">1. Eiffel Tower, France</h6>
+                </div>
+                <div class="col">
+                  <p>•  The Eiffel Tower is one of France's most famous sight. Sitting in the heart of the Champ de Mars in Paris, the wrought-iron tower was originally built to serve as the entrance to the 1889 World's Fair.</p>
+                  <p>•	At night, the entire tower is illuminated with golden lights.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/Qx_c1X3zfEc" title="YouTube video player" frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.991624607563!2d2.292292617443847!3d48.8583701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sEiffel%20Tower!5e0!3m2!1sen!2slk!4v1688117068674!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/colosseum.jpg" alt="colosseum" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">2. Colosseum, Italy</h6>
+                </div>
+                <div class="col">
+                  <p>•	The Colosseum in Rome, Italy, is a large amphitheater that hosted events like gladiatorial games. Design Pics Inc. The Colosseum, also named the Flavian Amphitheater, is a large amphitheater in Rome. 
+                      It was built during the reign of the Flavian emperors as a gift to the Roman people.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/TpwSV8DvXx0" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.1230728428554!2d12.490042217443847!3d41.890210200000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f61b6532013ad%3A0x28f1c82e908503c4!2sColosseum!5e0!3m2!1sen!2slk!4v1688122260323!5m2!1sen!2slk" 
+                      width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/museumfrance.jpg" alt="louvre" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">3. Louvre Museum, France</h6>
+                </div>
+                <div class="col">
+                  <p>•	The world's largest art museum, and the most visited, sits right on the bank of the Seine River. 
+                      The original 13th-century Louvre Palace that once stood here was expanded and rebuilt over the centuries, 
+                      resulting in the massive almost 73,000-square-meter building you see today.
+                  </p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/zp1BXPX8jcU" title="YouTube video player" frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.874101278919!2d2.337644!3d48.8606111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e671d877937b0f%3A0xb975fcfa192f84d4!2sLouvre%20Museum!5e0!3m2!1sen!2slk!4v1688122775491!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/-venice.jpg" alt="vanice" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">4. Venice Canals, Italy</h6>
+                </div>
+                <div class="col">
+                  <p>•	Italy's magical "floating city" has a wealth of beauty, romance, and history to please every visitor. 
+                      Over 150 canals run through Venice, connecting 118 tiny islands via some 400 bridges and a number of walkways.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/HDpX9dnJHmk" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d358558.39246930345!2d12.057681666797771!3d45.40455131521376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477eb1daf1d63d89%3A0x7ba3c6f0bd92102f!2sVenice%2C%20Metropolitan%20City%20of%20Venice%2C%20Italy!5e0!3m2!1sen!2slk!4v1688123050241!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/mafferhorn.jpg" alt="matterhorn" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">5. The Matterhorn, Switzerland</h6>
+                </div>
+                <div class="col">
+                  <p>•	The Matterhorn is a mountain of the Alps, straddling the main watershed and border between Switzerland and Italy. It is a large, near-symmetric pyramidal peak in the extended Monte Rosa area of the Pennine Alps,
+                      whose summit is 4,478 metres high, making it one of the highest summits in the Alps and Europe.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/5xqgvRIUffI" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11089.526120228742!2d7.64957826977539!3d45.983610999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478f3371a63419fb%3A0x16dd76b8ed512c51!2sMatterhorn%20Glacier!5e0!3m2!1sen!2slk!4v1688123661598!5m2!1sen!2slk"
+                   width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+
+
+            <div id="america" class="container-fluid tab-pane fade desti">
+              <img src="./images/theme.webp" alt="Europe" class="img-fluid theme_img">
+              <h1 class="title">America</h1>
+              <p class="theme_para">...Many of the top attractions in America...</p>
+              <p><hr></p>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/grand.webp" alt="canyon" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">1. Grand Canyon</h6>
+                </div>
+                <div class="col">
+                  <p>•	This incredible natural attraction is one of the most visited places in the United States. Carved out by the Colorado River, the Grand Canyon cuts deep into the landscape, creating dramatic cliff walls and ledges. Visitors standing on the rim of the canyon can 
+                      see down to the canyon floor a mile below, and look out over the ridges and cliffs that run as far as the eye can see.
+                  </p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/huqJUghX26Y" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12894.96755365152!2d-112.12278435170388!3d36.09977949702397!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80cc0654bd27e08d%3A0xb1c2554442d42e8d!2sGrand%20Canyon!5e0!3m2!1sen!2slk!4v1688145464157!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/niagara.jpg" alt="niagara" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">2. Niagara Falls</h6>
+                </div>
+                <div class="col">
+                  <p>•	Situated along the Canada-US border, Niagara Falls is one of the most famous waterfalls in the world. The water from Lake Erie flows 
+                      into Lake Ontario over these massive waterfalls, known for the great quantity of water that is constantly tumbling over the vertical drop.
+                  </p>
+                  <iframe width="150" height="150" src="https://www.youtube.com/embed/Pbs0yR5nfYo" title="YouTube video player" frameborder="0" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d93223.581047702!2d-79.15639280277897!3d43.099535945553754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d363ea29e633b7%3A0x61975ae4b9c5aab3!2sNiagara%20Falls%2C%20NY%2C%20USA!5e0!3m2!1sen!2slk!4v1688147135781!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/libertly.jpg" alt="liberty" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">3. Statue of Liberty</h6>
+                </div>
+                <div class="col">
+                  <p>•	A universal symbol of freedom, the Statue of Liberty is America's most familiar icon and the largest statue in the world. Standing proudly in New York Harbor, 
+                      visitors can admire the statue from various points around the city, particularly Battery Park, or take a ferry right to the statue.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/zIeU4f3fuVo" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d48404.902183761755!2d-74.11659817832023!3d40.68924940000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25090129c363d%3A0x40c6a5770d25022b!2sStatue%20of%20Liberty!5e0!3m2!1sen!2slk!4v1688147075149!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/waikiki.jpg" alt="waikiki" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">4. Waikiki</h6>
+                </div>
+                <div class="col">
+                  <p>•	Home to the most popular beach in the Hawaiian Islands and possibly the most famous beach in the Pacific, 
+                      Waikiki has been a tourist destination for over a century. Today this area is a cross between tropical paradise and modern city.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/mVKlgIQOhxI" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14871.122395057826!2d-157.84299801110672!3d21.28015063169799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7c006df4e5c129af%3A0x4633ddc52a688878!2sWaikiki%2C%20Honolulu%2C%20HI%2096815%2C%20USA!5e0!3m2!1sen!2slk!4v1688146999693!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/yosmite.jpg" alt="yosmite" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">5. Yosemite National Park</h6>
+                </div>
+                <div class="col">
+                  <p>•	One of America's most loved parks, Yosemite National Park is one of the best places 
+                    to visit in California, particularly for nature lovers.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/0Q3uf1YeTek" title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d403173.68198020634!2d-119.81848076718751!3d37.865101100000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8096f09df58aecc5%3A0x2d249c2ced8003fe!2sYosemite%20National%20Park!5e0!3m2!1sen!2slk!4v1688146427101!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+
+
+            <div id="africa" class="container-fluid tab-pane fade desti">
+              <img src="./images/theme.webp" alt="Europe" class="img-fluid theme_img">
+              <h1 class="title">Africa</h1>
+              <p class="theme_para">...Africa is distinctively unique continent among all 7 continents of the world. Africa has a very diverse culture...</p>
+              <p><hr></p>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/capetown.jpg" alt="capetown" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">1. Explore Cape Town, South Africa</h6>
+                </div>
+                <div class="col">
+                  <p>•	Cape Town sits at the southern tip of South Africa, near where the Atlantic Ocean and Indian Ocean meet at the Cape of Good Hope. 
+                      It is a culturally rich and visually stunning city that is very easy to fall in love with on a first visit.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/Py4NpNQq9_w" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d847643.4413499493!2d17.996606244119874!3d-33.912640640439946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f53e8f1037477d%3A0x546df92e1993715b!2sExplore%20Cape%20Town%20Tours!5e0!3m2!1sen!2slk!4v1688148831115!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/pyramid.jpg" alt="pyramid" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">2. Witness the Pyramids of Giza, Egypt</h6>
+                </div>
+                <div class="col">
+                  <p>•	The Giza Pyramid Complex, also called the Giza Necropolis, is the site on the Giza Plateau in Greater Cairo, 
+                      Watching the sun rise or set over the pyramids of Giza in Egypt from the back of a camel is an experience you'll never forget. </p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/u1S9p3IfCV0" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> 
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.0742454579336!2d31.12798938885498!3d29.97729620000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584f7de239bbcd%3A0xca7474355a6e368b!2sGiza%20Necropolis!5e0!3m2!1sen!2slk!4v1688149214070!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>   
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/victoriafalls.jpg" alt="victoriafalls" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">3. Victoria Fall</h6>
+                </div>
+                <div class="col">
+                  <p>•	Visit Victoria Falls during the rainy seasons, when the water volume is high, and you'll understand why locals call this impressive waterfall "The Smoke That Thunders." The sound of water rushing over rock before dropping into a pool 
+                      some 300-plus-feet below sounds like the roll of thunder, and the mist that spews back up resembles thick smoke. It is an impressive sight.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/t-vxanB58SQ" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3796.1563847411435!2d25.851521774501837!3d-17.92485847901291!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x194fefb3c6f2704b%3A0xbc8c251a880c77b4!2sVictoria%20Falls%20Africa!5e0!3m2!1sen!2slk!4v1688149512327!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/kruger.jpg" alt="kruger" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">4. Kruger National Park, South Africa</h6>
+                </div>
+                <div class="col">
+                  <p>•	Kruger National Park is one of the best game reserves in Africa, 
+                      and one of the oldest in South Africa. If you're a wildlife lover, this famous park definitely needs to be on your South Africa itinerary.</p>
+                      <iframe width="250" height="150" src="https://www.youtube.com/embed/Wh-aeugBA3E" title="YouTube video player" frameborder="0" 
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3645.20944857538!2d31.552165274721354!3d-23.988379877417767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ec34896c535a0a1%3A0x9a504ed31f67787b!2sKruger%20National%20Park!5e0!3m2!1sen!2slk!4v1688149755179!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+              <hr>
+              <div class="row">
+                <div class="col">
+                  <img src="./images/drakensberg.jpg" alt="drakensberg" class="mx-auto d-block desti_img">
+                  <h6 class="text-center">5. The Drakensberg, KwaZulu-Natal</h6>
+                </div>
+                <div class="col">
+                  <p>•	The spectacular Drakensberg, meaning "Dragon Mountains," is one of the 
+                    top places to visit in KwaZulu-Natal and a popular vacation destination for South Africans. It's also home to the country's highest peaks.</p>
+                  <iframe width="250" height="150" src="https://www.youtube.com/embed/fIHjo2g6R-c" title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14112.939440967713!2d29.673033546037278!3d-27.833313492407086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1eed966d9fc24959%3A0x74cd7b4b5a2e908d!2sDrakensberg!5e0!3m2!1sen!2slk!4v1688150003034!5m2!1sen!2slk" 
+                  width="200" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+
+
+            <div id="aboutus" class="container tab-pane fade about_us">
+              <p>
+                Traveler,<br>Sri Lanka. <br>Inspired by their passion for travel and adventure our travel writers share advice on attractions in destinations around the world and offer tips and ideas for fulfilling journeys.
+                 Our team aims to inspire travel, help travelers decide where to go and what to see, and ensure people make the most of their trips. <br><br>
+                Traveler group is a privately held corporation formed in 2020.
+              </p>
+            </div>
+
+
+            <div id="contactus" class="container-fluid tab-pane fade contact_us">
+              <div class="container-fluid">
+                <h4 class="text-center">Contact Us</h4>
+                <p class="text-center">Leave us a massage</p>
+                <form>
+                  <div class="form-floating mb-3 mt-3">
+                    <input type="text" class="form-control" id="Fname" placeholder="Enter first name" required>
+                    <label for="Fname">First Name</label>
+                  </div>
+                  <div class="form-floating mt-3 mb-3">
+                    <input type="text" class="form-control" id="Lname" placeholder="Enter last name" required>
+                    <label for="Lname">Last Name</label>
+                  </div>
+                  <div class="form-floating mt-3 mb-3">
+                    <input type="text" class="form-control" id="Country" placeholder="Enter country" required>
+                    <label for="Country">Country</label>
+                  </div>
+                  <div class="form-floating mt-3 mb-3">
+                    <textarea class="form-control" id="Comment" placeholder="Comment goes here" required></textarea>
+                    <label for="Comment">Comments</label>
+                  </div>
+                  <button type="submit" class="btn btn-secondary" onclick="alert('Submitted')">Submit</button>
+                </form>
+              </div>              
+            </div>
+        </div>
+
+
+        <footer class="navbar navbar-expand navbar-light bg-secondary fixed-bottom justify-content-center">
+            <b>Follow us</b>
+            <a href="#"><img src="./images/instagram.png" alt="insta"></a>
+            <a href="#"><img src="./images/twiter.png" alt="twit"></a>
+            <a href="#"><img src="./images/snapchat.png" alt="snap"></a>
+            <a href="#"><img src="./images/fb.png" alt="fb"></a>
+            <b>&copy;2020 Traveler All Rights Reserved</b>
+        </footer>
+
+</body>
+</html>
